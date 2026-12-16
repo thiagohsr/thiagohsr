@@ -15,6 +15,8 @@ Software engineer with 15+ years across frontend, mobile, and full-stack develop
 
 I write the specs, review every change, and make the architecture calls myself — an AI coding agent does a lot of the implementation. That workflow, knowing what to specify and what to check closely, is part of what I'm trying to get better at.
 
+**[GraphCoach](https://graphcoach.interfacesdigitais.com.br/)**: a study coach built for the Graph Hacks 2026 hackathon (WeMakeDevs), whose memory is a FalkorDB knowledge graph. You play fill-in-the-blank puzzles, each answer updates your mastery of the concepts involved, and a Coach agent walks the graph from a weak concept back through its prerequisites to recommend the next puzzle. Every decision is stored with its evidence, so "Why this?" shows the exact graph path the agent followed. [Demo video](https://www.youtube.com/watch?v=__oNbtAP77M) · [Hackathon certificate](https://www.wemakedevs.org/certificates/PWV3AB56PA)
+
 ## Tech Stack
 
 **Frontend & Mobile**
