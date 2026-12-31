@@ -3,7 +3,7 @@
 Software engineer with 15+ years across frontend, mobile, and full-stack development. Currently a **Software Engineer** at [Constellation Automotive Group](https://www.constellationautomotive.com/), and spending my own time getting hands-on with agentic AI systems — LangGraph, multi-agent orchestration, and the infra that runs them.
 
 - 📍 Coimbra, Portugal
-- 💼 Currently: React Native Engineer @ Constellation Automotive Group Tech hub (mobile frontend)
+- 💼 Currently: Software Engineer @ Constellation Automotive Group Tech hub (mobile frontend)
 - 🌱 Recently completed the **Agentic AI Nanodegree** (Udacity) — multi-agent systems, LangChain, CoT/ReAct
 - 🧭 Interested in **Applied AI / Forward Deployed Engineer** roles down the line, where sitting close to a real problem and owning it end-to-end matters, as well as **full-stack roles building AI-driven product features**
 - 🌐 Professional presentation: [thiagoramos.interfacesdigitais.com.br](https://thiagoramos.interfacesdigitais.com.br)
