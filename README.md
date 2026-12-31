@@ -1,6 +1,6 @@
 # Hi, I'm Thiago Ramos 👋
 
-Software engineer with 15+ years across frontend, mobile, and full-stack development. Currently a **React Native Engineer** at [BCA Europe](https://www.bcaeurope.com/), and spending my own time getting hands-on with agentic AI systems — LangGraph, multi-agent orchestration, and the infra that runs them.
+Software engineer with 15+ years across frontend, mobile, and full-stack development. Currently a **React Native Engineer** at [Constellation Automotive Group](https://www.constellationautomotive.com/), and spending my own time getting hands-on with agentic AI systems — LangGraph, multi-agent orchestration, and the infra that runs them.
 
 - 📍 Coimbra, Portugal
 - 💼 Currently: React Native Engineer @ BCA Europe (mobile frontend)
